@@ -561,7 +561,7 @@ hid.
 
 |                                    |          ZWebWrap          |        Pake         |    Nativefier     | Ferdium / Rambox | WebCatalog  | Chrome "Install as app" |
 | ---------------------------------- | :------------------------: | :-----------------: | :---------------: | :--------------: | :---------: | :---------------------: |
-| Status                             |   0.2.0, **unreleased**    |       Active        | **Archived 2023** |      Active      | Commercial  |    Built into Chrome    |
+| Status                             |   0.2.0    |       Active        | **Archived 2023** |      Active      | Commercial  |    Built into Chrome    |
 | Size                               |         **~15 MB**         |       ~10 MB        |      150 MB+      |     150 MB+      |   150 MB+   |          Zero           |
 | **Ad blocking**                    | ✅ **Real filter engine**  | ⚠️ Hand-written CSS |        ❌         |        ❌        | ⚠️ Claimed  |    ⚠️ Browser's own     |
 | Self-updating filter lists         |             ✅             |         ❌          |        ❌         |        ❌        |     ❓      |            —            |
