@@ -130,11 +130,6 @@ ZWebWrap gives you a real desktop app instead:
   there isn't one. It reaches the network for the ad filter lists, and for a
   page's own title and icon when you add it. Nothing else, ever
 
-> [!WARNING]
-> **Version 0.2.0 — there has been no release yet.** No downloads, no signed
-> binaries. You can build it yourself; see
-> [Building and running](#building-and-running).
-
 ---
 
 ## WebHID: USB hardware from a web page
